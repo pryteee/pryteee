@@ -11,30 +11,32 @@
     "user_line": "prytee@github",
     "top_fields": [
       { "label": "Role",   "value": "B.Tech Student" },
-      { "label": "Focus",  "value": "AI/ML, Fullstack, Data science" },
+      { "label": "Focus",  "value": "Data & Analytics" },
       { "label": "Origin", "value": "Bhubaneswar, Odisha" },
       { "label": "Status", "value": "Building, learning, shipping" },
-      { "label": "Tools",  "value": "VScode, Git, Linux, Docker" }
+      { "label": "Tools",  "value": "VScode, Git, Github, Docker" }
     ],
     "sections": [
       {
         "header": "Stack",
         "type": "fields",
         "items": [
-          { "label": "Lang",     "value": "• Python • C • SQL • Javascript" },
-          { "label": "Backend",  "value": "• FastAPI • NodeJS" },
-          { "label": "AI/ML",    "value": "• Tensorflow • Scikit-learn • LLMs" },
-          { "label": "Database", "value": "• MySQL • MongoDB" }
+          { "label": "Languages", "value": "• Python • SQL • C • JavaScript" },
+          { "label": "Data & ML", "value": "• Pandas • NumPy • Scikit-learn • LightGBM" },
+          { "label": "Visualization", "value": "• Matplotlib" },
+          { "label": "Development", "value": "• FastAPI • React • Next.js" },
+          { "label": "Database", "value": "• MySQL" },
+          { "label": "Tools", "value": "• Git • GitHub • Docker • VS Code" }
         ]
       },
       {
         "header": "Projects",
         "type": "fields",
         "items": [
-          { "label": "T&C Scanner",   "value": "AI-powered Chrome extension for T&C analysis" },
-          { "label": "Risk Pipeline", "value": "End-to-end student dropout prediction" },
-          { "label": "API Analyzer",  "value": "API monitoring & reliability tool" },
-          { "label": "Portfolio",     "value": "Developer portfolio & project showcase" }
+          { "label": "Customer Churn", "value": "Telecom customer churn prediction using machine learning" },
+          { "label": "T&C Scanner", "value": "AI-powered Chrome extension for Terms & Conditions analysis" },
+          { "label": "Risk Pipeline", "value": "End-to-end student dropout risk prediction" },
+          { "label": "API Analyzer", "value": "API monitoring and reliability analysis tool" }
         ]
       },
       {
